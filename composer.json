@@ -1,0 +1,24 @@
+{
+    "name": "neillolochavezcutipa/php-framework",
+    "autoload": {
+        "psr-4": {
+            "Neillolochavezcutipa\\PhpFramework\\": "src/",
+            "Public\\": "public/"
+        }
+    },
+    "authors": [
+        {
+            "name": "NeilChavez",
+            "email": "lolochavez22@icloud.com"
+        }
+    ],
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^4.0",
+        "friendsofphp/php-cs-fixer": "^3.91",
+        "symfony/var-dumper": "^7.4",
+        "phpunit/phpunit": "^11.5"
+    },
+    "require": {
+      "php": "^8.2"
+    }
+}
